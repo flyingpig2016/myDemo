@@ -1,10 +1,16 @@
 {
   "name": "myDemo",
   "version": "1.0.0",
+  "private": true,
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev:react": "pnpm --filter react-app dev",
+    "dev:vue": "pnpm --filter vue-app dev",
+    "dev:all": "pnpm -C packages/react-app dev & pnpm -C packages/vue-app dev",
+    "build:react": "pnpm --filter react-app build",
+    "build:vue": "pnpm --filter vue-app build",
+    "build": "pnpm -r build"
   },
   "keywords": [],
   "author": "",
